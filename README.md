@@ -42,6 +42,10 @@ Built systems using sensors, interrupts and PWM, including a traffic-light contr
 Designed digital logic in VHDL and developed Python testbenches to verify its behaviour.  
 **Technologies:** VHDL, Python
 
+**[Multithreaded Sequence Analysis](https://github.com/fridaberge/object-oriented-programming/tree/main/Oblig5)**
+Processed immune-receptor sequences in parallel using threads and lock-protected data structures. Compared subsequence counts between infected and healthy groups to identify differences.  
+Technologies: Java, multithreading, HashMap, ReentrantLock
+
 ## Technical Skills
 
 | Area | Languages, tools and concepts |
