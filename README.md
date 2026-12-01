@@ -28,6 +28,12 @@ Implemented graphs, trees, sorting algorithms and pathfinding algorithms.
 **[Machine Learning From Scratch](https://github.com/fridaberge/machine-learning-from-scratch)**  
 Implemented and evaluated models and algorithms in Python and NumPy, including logistic regression, neural networks, PCA and genetic algorithms.  
 **Technologies:** Python, NumPy, Jupyter Notebook
+
+
+**[Multithreaded Sequence Analysis](https://github.com/fridaberge/object-oriented-programming/tree/main/Oblig5)**
+Processed immune-receptor sequences in parallel using threads and lock-protected data structures. Compared subsequence counts between infected and healthy groups to identify differences.  
+Technologies: Java, multithreading, HashMap, ReentrantLock
+
 ### Embedded Systems
 
 **[SoC Motor Control](https://github.com/fridaberge/soc-motor-control-fpga)**  
@@ -41,10 +47,6 @@ Built systems using sensors, interrupts and PWM, including a traffic-light contr
 **[Digital Design and Computer Architecture](REPLACE_WITH_EXACT_REPOSITORY_URL)**  
 Designed digital logic in VHDL and developed Python testbenches to verify its behaviour.  
 **Technologies:** VHDL, Python
-
-**[Multithreaded Sequence Analysis](https://github.com/fridaberge/object-oriented-programming/tree/main/Oblig5)**
-Processed immune-receptor sequences in parallel using threads and lock-protected data structures. Compared subsequence counts between infected and healthy groups to identify differences.  
-Technologies: Java, multithreading, HashMap, ReentrantLock
 
 ## Technical Skills
 
