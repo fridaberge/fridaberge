@@ -48,6 +48,12 @@ Built systems using sensors, interrupts and PWM, including a traffic-light contr
 Designed digital logic in VHDL and developed Python testbenches to verify its behaviour.  
 **Technologies:** VHDL, Python
 
+### Web Development
+
+**[Berge Nails — Salon Website and Booking System](https://github.com/fridaberge/nail-salon)**  
+Created a nail salon website and appointment booking system as an IT1 project in upper secondary school.  
+**Technologies:** HTML, CSS, PHP, MySQL
+
 ## Technical Skills
 
 | Area | Languages, tools and concepts |
