@@ -54,6 +54,10 @@ Designed digital logic in VHDL and developed Python testbenches to verify its be
 Created a nail salon website and appointment booking system as an IT1 project in upper secondary school.  
 **Technologies:** HTML, CSS, PHP, MySQL
 
+**[Personal Portfolio — Work in Progress](https://github.com/fridaberge/website)**  
+Building a personal portfolio to present my background, technical skills and projects. The website is under active development; its content, layout and features are not yet complete.  
+**Technologies:** React, JavaScript, HTML, CSS, Vite
+
 ## Technical Skills
 
 | Area | Languages, tools and concepts |
